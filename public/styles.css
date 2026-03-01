@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: pink;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+main {
+  max-width: 800px;
+  margin: 16px auto;
+  padding: 16px;
+}
+
+@media (max-width: 600px) {
+  main {
+    margin: 8px;
+    padding: 12px;
+  }
+}
+
+.post {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.post-actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #0077cc;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.btn-danger {
+  background: #d33;
+}
+
+.delete-form {
+  display: inline;
+}
+
+.delete-form button {
+  background: #d33;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.delete-form button:hover {
+  background: #b00;
+}
+
+form {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 8px;
+}
+
+input[type="text"],
+textarea {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+button {
+  margin-top: 12px;
+  padding: 10px;
+  background: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #005fa3;
+}
